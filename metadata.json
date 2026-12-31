@@ -1,0 +1,6 @@
+{
+  "name": "Petualangan Matematika 5",
+  "description": "Game edukasi interaktif Matematika Kelas 5 SD Semester 2 Kurikulum Merdeka (Bab 6 Sudut, Bab 7 Bangun Datar, Bab 8 Data, Bab 9 Bilangan Cacah sampai 1.000.000) lengkap dengan dashboard guru dan ekspor Google Docs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
